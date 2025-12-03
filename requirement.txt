@@ -1,0 +1,22 @@
+# FastAPI Backend Requirements
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+
+# Data Processing
+pandas==2.1.3
+openpyxl==3.1.2
+
+# HTTP Requests
+requests==2.31.0
+
+# AI/LLM
+openai==1.3.7
+
+# Web Automation
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Web Framework
+streamlit>=1.28.0
